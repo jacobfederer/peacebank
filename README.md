@@ -1,5 +1,7 @@
 # Peacebank
 
+<img src="assets/brand/icon.svg" alt="Peacebank seedling" width="80" height="65">
+
 **Open by nature. Peaceful by design. Simple by choice. Built together.**
 
 Peacebank aims to build reliable, accessible and affordable financial infrastructure for everyday life in Europe. The goal is to cover costs and build reserves without pressure to maximize profit or growth. We want the software, finances, governance, operating processes and research to be open, while protecting each customer's privacy.
