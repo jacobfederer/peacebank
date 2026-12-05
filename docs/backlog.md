@@ -1,20 +1,20 @@
 # Research backlog
 
-These issues are local drafts. The labels are suggested. Publication requires founder approval.
+These are public research notes drafted as future GitHub issues. The labels are suggestions. The founder decides when to open issues from this list.
 
 ## 1 · Name clearance
 
 **Labels** · `legal`, `brand`
 
-**Context** · Peacebank is an internal working name. The [preliminary notes](regulatory.md#preliminary-name-research) record leads only.
+**Context** · Peacebank is the working name used in the GitHub repository. The [preliminary notes](regulatory.md#preliminary-name-research) record leads only.
 
-**Questions** · Do exact or similar marks or bank-designation rules constrain the intended use? Are the proposed GitHub namespace and domains available?
+**Questions** · Do exact or similar marks or bank-designation rules constrain the intended use? Are the proposed domains available?
 
 **Done when**
 
 - Record dated queries and results for PEACEBANK, PEACE BANK and variants in DPMA, EUIPO/TMview and WIPO, covering classes 9, 36 and 42.
 - Obtain qualified review of §39 KWG and applicable Belgian and EU name rules. Record the recommendation and remaining uncertainty.
-- Record dated GitHub and .org, .com, .de and .eu availability checks from authoritative services. Leave registration and purchase for a separate, explicitly approved step.
+- Record the current GitHub repository and dated .org, .com, .de and .eu availability checks from authoritative services. Leave registration and purchase for a separate, explicitly approved step.
 
 ## 2 · Legal structure and mission safeguards
 
@@ -72,14 +72,14 @@ These issues are local drafts. The labels are suggested. Publication requires fo
 
 **Labels** · `community`, `governance`
 
-**Context** · The founder starts the technical work. The project needs other perspectives at an early stage.
+**Context** · The project needs perspectives from several disciplines. People may contribute occasionally or take on ongoing work as needs emerge.
 
 **Questions** · Which tasks suit occasional contributions? Which responsibilities need dependable maintainers or independent qualified review?
 
 **Done when**
 
 - Draft a short contribution invitation for finance-sector, legal, compliance, risk, security and other contributors. Include a plain-language way to participate.
-- Propose how to recognize contributions and delegate scoped maintainership as people earn trust. Leave outreach and publication for explicit approval.
+- Identify any work that already needs a regular maintainer. Describe how someone might take it on through contribution, review and trust. Leave outreach and publication for explicit approval.
 
 ## 7 · Everyday account and simulated MVP
 

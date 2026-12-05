@@ -1,14 +1,16 @@
 # Contributing
 
-Peacebank is a founder-led project in local development. The [backlog](docs/backlog.md) lists open questions people can help investigate. A concise description of a problem or a source with a short explanation is enough to start. Git and programming knowledge are optional.
+Peacebank’s documentation and research are public on GitHub. The process for accepting public contributions is still being set up. The [backlog](docs/backlog.md) lists questions you can help investigate. A short observation or a source with a few words of context is enough to start. Git and programming knowledge are optional.
+
+Take on what you have time and energy for. If you need help, more time or a break, tell the people working with you so they can adjust. In reviews, explain your concerns and make room for a different view.
 
 ## How to contribute
 
 1. Pick a question or describe a new one. Explain who it affects, what you already know and what would count as a useful result.
-2. Share a small draft with the founder through an agreed private channel during local development. Use plain language, date primary sources and flag assumptions. For sensitive material, follow the [security policy](SECURITY.md).
+2. While contribution terms are being worked out, share a small draft with the founder through an agreed private channel. Use plain language, date primary sources and flag assumptions. For sensitive material, follow the [security policy](SECURITY.md).
 3. Revise with feedback. For a repository change, describe what changed, link the relevant backlog item or decision, and note the checks you ran.
 
-If public participation is approved, use discussions for early ideas, issues for scoped work and pull requests for changes. Maintainers should help turn comments and meeting contributions into reviewable changes so that contributors can participate without using Git. See [governance](docs/governance.md) and the [code of conduct](CODE_OF_CONDUCT.md).
+Once public contributions open, use GitHub discussions for early ideas, issues for specific tasks and pull requests for changes. Maintainers should help turn comments and meeting contributions into reviewable changes so that contributors can participate without using Git. See [governance](docs/governance.md) and the [code of conduct](CODE_OF_CONDUCT.md).
 
 ## Before requesting review
 
@@ -19,4 +21,4 @@ If public participation is approved, use discussions for early ideas, issues for
 
 ## Licensing
 
-Code, original documentation and brand assets each need explicit terms before public release. The founder must approve the licensing and contribution terms before opening public source or accepting public contributions. See the [license comparison](docs/technology.md#licensing).
+Licensing for code, original documentation and brand assets is still open. The founder will approve those terms before the project makes an open-source release or accepts public contributions. See the [license comparison](docs/technology.md#licensing).

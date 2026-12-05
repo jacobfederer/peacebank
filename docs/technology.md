@@ -25,4 +25,4 @@ Database, hosting, identity, code generation and detailed layout are open decisi
 | MIT | Code | Short permissive terms requiring preservation of the copyright and permission notice. The text has no express patent grant. [License text](https://opensource.org/license/mit). |
 | CC BY 4.0 | Original documentation | Allows reuse and adaptation, including commercial reuse, subject to attribution and change notices. Verify rights to any third-party material. [License terms](https://creativecommons.org/licenses/by/4.0/). |
 
-License selection is open for code, original documentation and assets. Approve explicit outbound licenses and inbound contribution terms before publishing source or accepting public contributions. Record the approved scope and required notices in a decision. See the [licensing backlog item](backlog.md#11--licensing).
+License selection is open for code, original documentation and assets. Agree licenses and contribution terms before making an open-source release or accepting public contributions. Record the approved scope and required notices in a decision. See the [licensing backlog item](backlog.md#11--licensing).
