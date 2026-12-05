@@ -1,0 +1,27 @@
+name: Proposal
+description: Suggest a change or an open research question.
+body:
+  - type: markdown
+    attributes:
+      value: Keep personal data, secrets and vulnerability details out of this form.
+  - type: textarea
+    id: context
+    attributes:
+      label: Problem and context
+      description: Who is affected, and what should change?
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Proposal or research question
+      description: Describe the options, evidence and assumptions in plain language.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: What would count as done?
+      description: List the evidence, review or result needed to close this issue.
+    validations:
+      required: true
